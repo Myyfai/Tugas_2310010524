@@ -1,0 +1,19 @@
+[project]
+name = "PySide Widgets Project"
+
+[tool.pyside6-project]
+files = [
+    "Laporan.py",
+    "Obat.py",
+    "crud.py",
+    "form.ui",
+    "form_laporan.ui",
+    "form_obat.ui",
+    "form_pasien.ui",
+    "form_rekam.ui",
+    "form_resep.ui",
+    "main.py",
+    "pasien.py",
+    "rekam.py",
+    "resep.py",
+]
