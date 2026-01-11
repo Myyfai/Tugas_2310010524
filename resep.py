@@ -70,7 +70,7 @@ class ResepForm(QWidget):
 
         if pesan == QMessageBox.Yes:
             idr = self.form.EditIdResep.text()
-            self.aksi.hapusResep(ido)
+            self.aksi.hapusResep(idr)
             self.tampilDataResep()
 
     def tampilDataResep(self):
