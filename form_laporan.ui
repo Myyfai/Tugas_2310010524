@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>500</width>
-    <height>360</height>
+    <width>736</width>
+    <height>405</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -23,7 +23,7 @@
     </rect>
    </property>
    <property name="placeholderText">
-    <string>(auto)</string>
+    <string>ID Laporan</string>
    </property>
   </widget>
   <widget class="QLineEdit" name="EditIdObatLaporan">
@@ -36,7 +36,7 @@
     </rect>
    </property>
    <property name="placeholderText">
-    <string>id_obat</string>
+    <string>ID Obat</string>
    </property>
   </widget>
   <widget class="QLineEdit" name="EditNamaObatLaporan">
@@ -44,7 +44,7 @@
     <rect>
      <x>20</x>
      <y>60</y>
-     <width>360</width>
+     <width>281</width>
      <height>25</height>
     </rect>
    </property>
@@ -79,23 +79,26 @@
    </property>
   </widget>
   <widget class="QLineEdit" name="EditStatusLaporan">
+   <property name="enabled">
+    <bool>false</bool>
+   </property>
    <property name="geometry">
     <rect>
      <x>20</x>
      <y>140</y>
-     <width>300</width>
+     <width>281</width>
      <height>25</height>
     </rect>
    </property>
    <property name="placeholderText">
-    <string>Status</string>
+    <string>Status/Habis</string>
    </property>
   </widget>
   <widget class="QPushButton" name="BtnSimpan">
    <property name="geometry">
     <rect>
-     <x>30</x>
-     <y>300</y>
+     <x>20</x>
+     <y>180</y>
      <width>80</width>
      <height>30</height>
     </rect>
@@ -107,8 +110,8 @@
   <widget class="QPushButton" name="BtnHapus">
    <property name="geometry">
     <rect>
-     <x>270</x>
-     <y>300</y>
+     <x>220</x>
+     <y>180</y>
      <width>80</width>
      <height>30</height>
     </rect>
@@ -120,8 +123,8 @@
   <widget class="QPushButton" name="BtnUbah">
    <property name="geometry">
     <rect>
-     <x>150</x>
-     <y>300</y>
+     <x>120</x>
+     <y>180</y>
      <width>80</width>
      <height>30</height>
     </rect>
@@ -129,6 +132,106 @@
    <property name="text">
     <string>Ubah</string>
    </property>
+  </widget>
+  <widget class="QLineEdit" name="lineCari">
+   <property name="geometry">
+    <rect>
+     <x>320</x>
+     <y>20</y>
+     <width>401</width>
+     <height>24</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QTableWidget" name="tblLaporan">
+   <property name="geometry">
+    <rect>
+     <x>320</x>
+     <y>50</y>
+     <width>401</width>
+     <height>192</height>
+    </rect>
+   </property>
+   <column>
+    <property name="text">
+     <string>ID laporan</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>ID Obat</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Nama Obat</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Stok Awal</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Stok Akhir</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Status</string>
+    </property>
+   </column>
+  </widget>
+  <widget class="QWidget" name="formLayoutWidget">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>270</y>
+     <width>701</width>
+     <height>101</height>
+    </rect>
+   </property>
+   <layout class="QFormLayout" name="formLayout">
+    <item row="0" column="0">
+     <widget class="QLabel" name="filterDataLabel">
+      <property name="text">
+       <string>Filter Data</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="1">
+     <widget class="QComboBox" name="comboFilter">
+      <item>
+       <property name="text">
+        <string>Semua</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Status</string>
+       </property>
+      </item>
+     </widget>
+    </item>
+    <item row="1" column="0">
+     <widget class="QLabel" name="statusLabel">
+      <property name="text">
+       <string>Status</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="1">
+     <widget class="QLineEdit" name="txtStatus"/>
+    </item>
+    <item row="2" column="1">
+     <widget class="QPushButton" name="btnCetak">
+      <property name="text">
+       <string>CETAK</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
   </widget>
  </widget>
  <resources/>

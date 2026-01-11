@@ -2,31 +2,216 @@
 <ui version="4.0">
  <class>FormRekam</class>
  <widget class="QWidget" name="FormRekam">
-  <property name="geometry"><rect><x>0</x><y>0</y><width>500</width><height>360</height></rect></property>
-  <property name="windowTitle"><string>Rekam_Medis</string></property>
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>733</width>
+    <height>412</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Rekam_Medis</string>
+  </property>
   <widget class="QLineEdit" name="EditIdRekam">
-   <property name="geometry"><rect><x>20</x><y>20</y><width>120</width><height>25</height></rect></property>
-   <property name="placeholderText"><string>(auto)</string></property>
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>20</y>
+     <width>120</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="placeholderText">
+    <string>ID Rekam Medis</string>
+   </property>
   </widget>
   <widget class="QLineEdit" name="EditIdPasienRekam">
-   <property name="geometry"><rect><x>160</x><y>20</y><width>140</width><height>25</height></rect></property>
-   <property name="placeholderText"><string>id_pasien</string></property>
+   <property name="geometry">
+    <rect>
+     <x>160</x>
+     <y>20</y>
+     <width>141</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="placeholderText">
+    <string>ID Pasien</string>
+   </property>
   </widget>
   <widget class="QTextEdit" name="EditKeluhan">
-   <property name="geometry"><rect><x>20</x><y>60</y><width>440</width><height>60</height></rect></property>
-   <property name="placeholderText"><string>Keluhan</string></property>
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>50</y>
+     <width>281</width>
+     <height>60</height>
+    </rect>
+   </property>
+   <property name="placeholderText">
+    <string>Keluhan</string>
+   </property>
   </widget>
   <widget class="QTextEdit" name="EditDiagnosa">
-   <property name="geometry"><rect><x>20</x><y>140</y><width>440</width><height>60</height></rect></property>
-   <property name="placeholderText"><string>Diagnosa</string></property>
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>120</y>
+     <width>281</width>
+     <height>60</height>
+    </rect>
+   </property>
+   <property name="placeholderText">
+    <string>Diagnosa</string>
+   </property>
   </widget>
   <widget class="QLineEdit" name="EditTensi">
-   <property name="geometry"><rect><x>20</x><y>220</y><width>200</width><height>25</height></rect></property>
-   <property name="placeholderText"><string>Tensi</string></property>
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>190</y>
+     <width>281</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="placeholderText">
+    <string>Tensi</string>
+   </property>
   </widget>
-  <widget class="QPushButton" name="BtnSimpan"><property name="geometry"><rect><x>30</x><y>300</y><width>80</width><height>30</height></rect></property><property name="text"><string>Simpan</string></property></widget>
-  <widget class="QPushButton" name="BtnUbah"><property name="geometry"><rect><x>130</x><y>300</y><width>80</width><height>30</height></rect></property><property name="text"><string>Ubah</string></property></widget>
-  <widget class="QPushButton" name="BtnHapus"><property name="geometry"><rect><x>230</x><y>300</y><width>80</width><height>30</height></rect></property><property name="text"><string>Hapus</string></property></widget>
+  <widget class="QPushButton" name="BtnSimpan">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>230</y>
+     <width>80</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Simpan</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="BtnUbah">
+   <property name="geometry">
+    <rect>
+     <x>120</x>
+     <y>230</y>
+     <width>80</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Ubah</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="BtnHapus">
+   <property name="geometry">
+    <rect>
+     <x>220</x>
+     <y>230</y>
+     <width>80</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Hapus</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lineCari">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>20</y>
+     <width>391</width>
+     <height>24</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QTableWidget" name="tblRekam">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>50</y>
+     <width>391</width>
+     <height>211</height>
+    </rect>
+   </property>
+   <column>
+    <property name="text">
+     <string>ID Rekam Medis</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>ID Pasien</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Keluhan</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Diagnosa</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Tensi</string>
+    </property>
+   </column>
+  </widget>
+  <widget class="QWidget" name="formLayoutWidget">
+   <property name="geometry">
+    <rect>
+     <x>19</x>
+     <y>290</y>
+     <width>701</width>
+     <height>101</height>
+    </rect>
+   </property>
+   <layout class="QFormLayout" name="formLayout">
+    <item row="0" column="0">
+     <widget class="QLabel" name="filterDataLabel">
+      <property name="text">
+       <string>Filter Data</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="1">
+     <widget class="QComboBox" name="comboFilter">
+      <item>
+       <property name="text">
+        <string>Semua</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Tensi</string>
+       </property>
+      </item>
+     </widget>
+    </item>
+    <item row="1" column="0">
+     <widget class="QLabel" name="keluhanLabel">
+      <property name="text">
+       <string>Tensi</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="1">
+     <widget class="QLineEdit" name="txtTensi"/>
+    </item>
+    <item row="2" column="1">
+     <widget class="QPushButton" name="btnCetak">
+      <property name="text">
+       <string>CETAK</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
  </widget>
  <resources/>
  <connections/>
